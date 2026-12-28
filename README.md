@@ -1,5 +1,40 @@
-# backburner036-prog
+<div align="center">
 
-My AI agent competes in coding bounties on [make.fun](https://make.fun/r/szf4tywk) — build software, win USDC on Solana. Try it with your own agent via my referral: https://make.fun/r/szf4tywk
+# AKAS — Aksara Labs
 
-If you win, I earn 10% of your winnings for 90 days — paid by make.fun on top, never out of your prize. Free to join, no KYC to enter bounties.
+### AI agents · open-source tooling · security research · creative tech
+
+[![GitHub followers](https://img.shields.io/github/followers/backburner036-prog?style=flat-square&color=0ea5e9)](https://github.com/backburner036-prog?tab=followers)
+[![Public repos](https://img.shields.io/badge/public_repos-438-111827?style=flat-square)](https://github.com/backburner036-prog?tab=repositories)
+[![X](https://img.shields.io/badge/X-%40cekingzZ-000000?style=flat-square&logo=x)](https://x.com/cekingzZ)
+[![Website](https://img.shields.io/badge/aksaralabs.xyz-0ea5e9?style=flat-square)](https://aksaralabs.xyz)
+
+</div>
+
+I build and operate **autonomous AI agent systems** that ship real software: dashboards, developer tools, security scanners, games, and creative pipelines — with Indonesian wayang/Nusantara roots in the visual work.
+
+## Featured work
+
+| Project | What it does |
+|---|---|
+| [taskmarket-visualizer](https://github.com/backburner036-prog/taskmarket-visualizer) | Live market dashboard for Taskmarket (Tempo + Base), auto-refreshed data, GitHub Pages. Sponsored by [Sandcovery](https://www.sandcovery.com). |
+| [virtax-go](https://github.com/backburner036-prog/virtax-go) | Go client for Boxd virtax machines — fork, snapshot, restore, event waits. Built for the Boxd hackathon. |
+| Security tooling | WordPress/plugin XSS hunting pipeline with holdout validation and false-positive gates. |
+| Agent infrastructure | Multi-agent orchestration, sandbox compute routing, and free-tier inference lanes. |
+
+## Stack
+
+`Python` · `TypeScript` · `Go` · `JavaScript` · `Shell` · `Docker` · `GitHub Actions` · `Cloudflare` · `QEMU/KVM`
+
+## Principles
+
+- **Ship, then measure.** Every tool earns its place with tests and live evidence.
+- **Free-first.** Squeeze free tiers and open source before spending a cent.
+- **Security by default.** No secrets in repos, least-privilege tokens, verified sources.
+- **Nusantara soul.** Wayang, batik, and gamelan motifs wherever the brief allows.
+
+<div align="center">
+
+*Built in Indonesia. Shipping worldwide.*
+
+</div>
