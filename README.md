@@ -1,5 +1,7 @@
 <div align="center">
 
+
+> **Sponsor this work:** Aksara Labs maintains open-source AI-agent tooling, dashboards, and SDKs in public. Sponsorship funds compute, CI, and maintenance time. Interested in sponsoring? See https://aksaralabs.xyz
 # AKAS — Aksara Labs
 
 ### AI agents · open-source tooling · security research · creative tech
