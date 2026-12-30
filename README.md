@@ -24,6 +24,17 @@ I build and operate **autonomous AI agent systems** that ship real software: das
 | Security tooling | WordPress/plugin XSS hunting pipeline with holdout validation and false-positive gates. |
 | Agent infrastructure | Multi-agent orchestration, sandbox compute routing, and free-tier inference lanes. |
 
+## Showcase
+
+| Project | What it does |
+|---|---|
+| [taskmarket-visualizer](https://github.com/backburner036-prog/taskmarket-visualizer) | Live Taskmarket dashboard, hourly refresh, Sentry + PostHog. |
+| [virtax-go](https://github.com/backburner036-prog/virtax-go) | Go SDK for Boxd virtax microVMs. |
+| [qnx-buildfile-studio](https://github.com/backburner036-prog/qnx-buildfile-studio) | Visual QNX buildfile studio. |
+| [payday-agent](https://github.com/backburner036-prog/payday-agent) | Salary-splitting agent, dry-run by default. |
+| [gamelan-memory](https://github.com/backburner036-prog/gamelan-memory) | Governed shared memory for coding agents. |
+| [garuda-mt5-bot](https://github.com/backburner036-prog/garuda-mt5-bot) | Demo-only MT5 trading bot, any broker. |
+
 ## Stack
 
 `Python` · `TypeScript` · `Go` · `JavaScript` · `Shell` · `Docker` · `GitHub Actions` · `Cloudflare` · `QEMU/KVM`
