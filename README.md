@@ -19,21 +19,21 @@ I build and operate **autonomous AI agent systems** that ship real software: das
 
 | Project | What it does |
 |---|---|
-| [taskmarket-visualizer](https://github.com/backburner036-prog/taskmarket-visualizer) | Live market dashboard for Taskmarket (Tempo + Base), auto-refreshed data, GitHub Pages. Sponsored by [Sandcovery](https://www.sandcovery.com). |
-| [virtax-go](https://github.com/backburner036-prog/virtax-go) | Go client for Boxd virtax machines — fork, snapshot, restore, event waits. Built for the Boxd hackathon. |
-| Security tooling | WordPress/plugin XSS hunting pipeline with holdout validation and false-positive gates. |
-| Agent infrastructure | Multi-agent orchestration, sandbox compute routing, and free-tier inference lanes. |
+| [taskmarket-visualizer](https://github.com/backburner036-prog/taskmarket-visualizer) | Live market dashboard for Taskmarket (Tempo + Base), public API with no key, data refreshed roughly hourly by GitHub Actions, hosted on GitHub Pages. Sponsored by [Sandcovery](https://www.sandcovery.com) for compute. |
+| [virtax-go](https://github.com/backburner036-prog/virtax-go) | Go SDK for virtax microVMs over gRPC — hand-written subset of common calls, full surface via `client.Raw`. Built for the virtax Holiday Hackathon. |
 
 ## Showcase
 
-| Project | What it does |
-|---|---|
-| [taskmarket-visualizer](https://github.com/backburner036-prog/taskmarket-visualizer) | Live Taskmarket dashboard, hourly refresh, Sentry + PostHog. |
-| [virtax-go](https://github.com/backburner036-prog/virtax-go) | Go SDK for Boxd virtax microVMs. |
-| [qnx-buildfile-studio](https://github.com/backburner036-prog/qnx-buildfile-studio) | Visual QNX buildfile studio. |
-| [payday-agent](https://github.com/backburner036-prog/payday-agent) | Salary-splitting agent, dry-run by default. |
-| [gamelan-memory](https://github.com/backburner036-prog/gamelan-memory) | Governed shared memory for coding agents. |
-| [garuda-mt5-bot](https://github.com/backburner036-prog/garuda-mt5-bot) | Demo-only MT5 trading bot, any broker. |
+Six showcase repositories, each with an [AGENTS.md](https://github.com/backburner036-prog/garuda-mt5-bot/blob/main/AGENTS.md)-style guide for AI agents, a plain-language FAQ, and a changelog.
+
+| Project | What it does | Docs |
+|---|---|---|
+| [taskmarket-visualizer](https://github.com/backburner036-prog/taskmarket-visualizer) | Live Taskmarket dashboard (Tempo + Base), roughly hourly refresh, Sentry + PostHog analytics (no session replay). | [FAQ](https://github.com/backburner036-prog/taskmarket-visualizer/blob/main/FAQ.md) · [AGENTS](https://github.com/backburner036-prog/taskmarket-visualizer/blob/main/AGENTS.md) |
+| [virtax-go](https://github.com/backburner036-prog/virtax-go) | Go SDK for virtax microVMs; verified against a live virtax 0.1.24 cluster. | [FAQ](https://github.com/backburner036-prog/virtax-go/blob/main/FAQ.md) · [AGENTS](https://github.com/backburner036-prog/virtax-go/blob/main/AGENTS.md) |
+| [qnx-buildfile-studio](https://github.com/backburner036-prog/qnx-buildfile-studio) | Write, validate (rules R01–R28) and visualize QNX buildfiles in the browser; companion script builds with `mkifs` (QNX SDP 8.0) and boots in QEMU. | [FAQ](https://github.com/backburner036-prog/qnx-buildfile-studio/blob/main/FAQ.md) · [AGENTS](https://github.com/backburner036-prog/qnx-buildfile-studio/blob/main/AGENTS.md) |
+| [payday-agent](https://github.com/backburner036-prog/payday-agent) | Splits payday 50/30/20 and swaps via Uniswap V3 on Sepolia testnet, dry-run by default with hard guardrails. | [FAQ](https://github.com/backburner036-prog/payday-agent/blob/master/FAQ.md) · [AGENTS](https://github.com/backburner036-prog/payday-agent/blob/master/AGENTS.md) |
+| [gamelan-memory](https://github.com/backburner036-prog/gamelan-memory) | Governed shared memory for coding agents: private findings only become shared after QC/human approval. Offline demo, no hosted demo claimed. | [FAQ](https://github.com/backburner036-prog/gamelan-memory/blob/main/FAQ.md) · [AGENTS](https://github.com/backburner036-prog/gamelan-memory/blob/main/AGENTS.md) |
+| [garuda-mt5-bot](https://github.com/backburner036-prog/garuda-mt5-bot) | Demo-only MT5 trading bot for any broker/prop firm that provides MT5 — setup wizard for capital + strategy, honest backtest win rates and martingale risk warnings. | [FAQ](https://github.com/backburner036-prog/garuda-mt5-bot/blob/main/FAQ.md) · [AGENTS](https://github.com/backburner036-prog/garuda-mt5-bot/blob/main/AGENTS.md) |
 
 ## Stack
 
