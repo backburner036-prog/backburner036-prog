@@ -5,7 +5,7 @@
 ### AI agents · open-source tooling · security research · creative tech
 
 [![GitHub followers](https://img.shields.io/github/followers/backburner036-prog?style=flat-square&color=0ea5e9)](https://github.com/backburner036-prog?tab=followers)
-[![Public repos](https://img.shields.io/badge/public_repos-446-111827?style=flat-square)](https://github.com/backburner036-prog?tab=repositories)
+[![Public repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fbackburner036-prog&query=%24.public_repos&label=public_repos&color=111827&style=flat-square)](https://github.com/backburner036-prog?tab=repositories)
 [![X](https://img.shields.io/badge/X-%40cekingzZ-000000?style=flat-square&logo=x)](https://x.com/cekingzZ)
 [![Website](https://img.shields.io/badge/aksaralabs.xyz-0ea5e9?style=flat-square)](https://aksaralabs.xyz)
 
